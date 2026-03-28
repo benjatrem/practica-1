@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+/* TARJETAS */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  width: 280px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* PERFIL */
+.avatar {
+  width: 80px;
+  border-radius: 50%;
+  display: block;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+}
+
+h2 span {
+  color: orange;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: gray;
+}
+
+.icons {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.box {
+  background: #f7f7f7;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+/* SKILLS */
+.skill {
+  margin: 10px 0;
+}
+
+.skill p {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bar {
+  height: 8px;
+  background: #ddd;
+  border-radius: 10px;
+}
+
+.bar div {
+  height: 100%;
+  background: #2ecc71;
+  border-radius: 10px;
+}
+
+/* PROYECTOS */
+.project {
+  padding: 15px;
+  border-radius: 15px;
+  margin: 10px 0;
+}
+
+.orange {
+  background: #ffe5d0;
+}
+
+.purple {
+  background: #e6dcff;
+}
+
+.yellow {
+  background: #fff3cd;
+}
+
+/* CONTACTO */
+.contact {
+  text-align: center;
+  margin-top: 20px;
+}
+
+button {
+  background: #ff6b4a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
